@@ -1,5 +1,5 @@
 #!name=小七自用模块
-#!desc=iOS轻稳去广告 | 微信HTTPDNS放行+分层QUIC | 零银行MITM | 主流App精简防OOM | 版本 v1.22
+#!desc=iOS轻稳去广告 | 微信HTTPDNS放行+分层QUIC | 零银行MITM | 主流App精简防OOM | 版本 v1.23
 
 [Rule]
 # --- 核心通信与高频业务直连(无MITM, 豁免QUIC阻断防微信/弱网卡顿) ---
@@ -29,6 +29,27 @@ DOMAIN-SUFFIX,push.apple.com,DIRECT
 DOMAIN,updates.cdn-apple.com,DIRECT
 DOMAIN-WILDCARD,time*.bytedance.com,DIRECT
 DOMAIN-WILDCARD,p*-sign.douyinpic.com,DIRECT
+DOMAIN-WILDCARD,api*-normal*.amemv.com,DIRECT
+DOMAIN-WILDCARD,api*-core*.amemv.com,DIRECT
+DOMAIN-WILDCARD,webcast*-normal*.amemv.com,DIRECT
+DOMAIN-WILDCARD,search*-normal*.amemv.com,DIRECT
+DOMAIN-WILDCARD,search*-search*.amemv.com,DIRECT
+DOMAIN-WILDCARD,aweme*.snssdk.com,DIRECT
+DOMAIN,frontier100-aweme.snssdk.com,DIRECT
+DOMAIN,imapi-oth.snssdk.com,DIRECT
+DOMAIN,gurd.snssdk.com,DIRECT
+DOMAIN,is.snssdk.com,DIRECT
+DOMAIN-WILDCARD,v*-default.ixigua.com,DIRECT
+DOMAIN-WILDCARD,v*-dy*.ixigua.com,DIRECT
+DOMAIN-SUFFIX,douyinvod.com,DIRECT
+DOMAIN-SUFFIX,douyinstatic.com,DIRECT
+DOMAIN-SUFFIX,zjcdn.com,DIRECT
+DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+DOMAIN,sso.douyin.com,DIRECT
+DOMAIN,open.douyin.com,DIRECT
+DOMAIN,www.douyin.com,DIRECT
+DOMAIN,m.douyin.com,DIRECT
+DOMAIN,ad.oceanengine.com,DIRECT
 DOMAIN-SUFFIX,jinritemai.com,DIRECT
 DOMAIN-SUFFIX,ecombdapi.com,DIRECT
 DOMAIN-SUFFIX,ecombdimg.com,DIRECT
@@ -319,7 +340,6 @@ DOMAIN,mesu.apple.com,DIRECT
 DOMAIN,mihoyo.com,DIRECT
 DOMAIN,mssdk.volces.com.queniusz.com,DIRECT
 DOMAIN,sysdk.cl2009.com,DIRECT
-DOMAIN,is.snssdk.com,DIRECT
 DOMAIN,polaris.zijieapi.com,DIRECT
 DOMAIN,klink.volceapplog.com,DIRECT
 DOMAIN,toblog.volceapplog.com,DIRECT
@@ -410,7 +430,6 @@ DOMAIN,smartop-sdkapi.jiguang.cn,DIRECT
 DOMAIN,sdk.verification.jiguang.cn,DIRECT
 DOMAIN,sdkapp.uve.weibo.com,DIRECT
 DOMAIN,ad.12306.cn,DIRECT
-DOMAIN-SUFFIX,byteimg.com,DIRECT
 # --- 应用专项广告拦截 ---
 IP-CIDR,101.36.166.16/30,REJECT,no-resolve
 DOMAIN-WILDCARD,pangolin*.snssdk.com,REJECT
@@ -1143,8 +1162,6 @@ DOMAIN,ms.applvn.com,REJECT
 DOMAIN,ms4.applovin.com,REJECT
 DOMAIN,ms4.applvn.com,REJECT
 DOMAIN,mssdk.voiceads.cn,REJECT
-DOMAIN,mssdk.volces.com,REJECT
-DOMAIN,mssdk.zijieapi.com,REJECT
 DOMAIN,mtj.baidu.com,REJECT
 DOMAIN,nadvideo2.baidu.com,REJECT
 DOMAIN,newvoice.chiq5.smart-tv.cn,REJECT
@@ -1736,7 +1753,6 @@ DOMAIN,ipv4.gdt.qq.com,REJECT
 DOMAIN,kadmimage.biz.weibo.com,REJECT
 DOMAIN,rhdc-acs.m.taobao.com,REJECT
 DOMAIN,lf-reward-video.bytedcdn.com,REJECT
-DOMAIN,vas-lf-x.snssdk.com,REJECT
 DOMAIN,ma.zijieapi.com,REJECT
 DOMAIN,feedback-c.zijieapi.com,REJECT
 DOMAIN,mktm.jd.com,REJECT
@@ -1763,8 +1779,6 @@ DOMAIN,vhdezl.skadsdkless.appsflyersdk.com,REJECT
 DOMAIN,vhdezl.cdn-settings.appsflyersdk.com,REJECT
 DOMAIN,tower.17gwx.com,REJECT
 DOMAIN,v6-novelapp.ixigua.com,REJECT
-DOMAIN,gecko5-hj.zijieapi.com,REJECT
-DOMAIN,gecko5-lq.zijieapi.com,REJECT
 DOMAIN,adim.pinduoduo.com,REJECT
 DOMAIN,static.66mobi.com,REJECT
 DOMAIN,tobapplog.ctobsnssdk.com,REJECT
@@ -2015,9 +2029,6 @@ DOMAIN,ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net,REJECT
 DOMAIN,adsdk.state.duoku.com,REJECT
 DOMAIN,ads5-normal-lf.zijieapi.com.skyworth,REJECT
 DOMAIN,ads3-normal-lf.zijieapi.com.skyworth,REJECT
-DOMAIN,ad.oceanengine.com.w.cdngslb.com,REJECT
-DOMAIN,ad.oceanengine.com.queniukw.com,REJECT
-DOMAIN,ad.oceanengine.com,REJECT
 DOMAIN,ad.k98y.cn,REJECT
 DOMAIN,ads.api.lerist.cc,REJECT
 DOMAIN,ads.chinaums.com,REJECT
@@ -5926,7 +5937,6 @@ DOMAIN-SUFFIX,devs.data.mob.com,REJECT
 DOMAIN-SUFFIX,delivery.wasu.cn,REJECT
 DOMAIN-SUFFIX,delivery-pc.wasu.cn,REJECT
 DOMAIN-SUFFIX,deliver.kuwo.cn,REJECT
-DOMAIN-SUFFIX,default.ixigua.com,REJECT
 DOMAIN-SUFFIX,de.pandora.xiaomi.com,REJECT
 DOMAIN-SUFFIX,dd.iask.cn,REJECT
 DOMAIN-SUFFIX,dcapps.disney.go.com,REJECT
@@ -7217,7 +7227,6 @@ DOMAIN-KEYWORD,-ad.wtzw.com,REJECT
 DOMAIN-KEYWORD,-be-pack-sign.pglstatp-toutiao.com,REJECT
 # --- 番茄小说 ---
 DOMAIN-WILDCARD,*novelapp.ixigua.com,REJECT
-DOMAIN-WILDCARD,*default.ixigua.com,REJECT
 DOMAIN,sf3-ttcdn-tos.pstatp.com,REJECT
 DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
 IP-CIDR,49.71.37.101/32,REJECT,no-resolve
@@ -7272,7 +7281,6 @@ DOMAIN,s3a.pstatp.com,REJECT
 DOMAIN,sdfp.snssdk.com,REJECT
 DOMAIN,tosv.boe.byted.org,REJECT
 DOMAIN,tosv.byted.org,REJECT
-DOMAIN,mssdk-bu.bytedance.com,REJECT
 DOMAIN,ether-pack.pangolin-sdk-toutiao.com,REJECT
 DOMAIN-KEYWORD,api-access.pangolin-sdk-toutiao,REJECT
 DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao,REJECT
@@ -7811,7 +7819,6 @@ DOMAIN,adash-evone.echargenet.com,REJECT
 DOMAIN,sdk.ad.sfys365.com,REJECT
 DOMAIN,popup-api.b612kaji.com,REJECT
 AND,((IP-CIDR,101.126.58.201/32,no-resolve),(DEST-PORT,6443)),REJECT
-AND,((OR,((DOMAIN-SUFFIX,bytegecko.com),(DOMAIN-SUFFIX,byteeffecttos.com))),(DOMAIN-KEYWORD,ncdn)),REJECT
 DOMAIN,rprain.log.mgtv.com,REJECT
 DOMAIN,axxd.xmseeyouyima.com,REJECT
 DOMAIN,apm-a.pinduoduo.com,REJECT
@@ -7829,7 +7836,6 @@ http-response ^https:\/\/grpc\.biliapi\.net\/bilibili\.app\.(interface\.v1\.(Tee
 
 [URL Rewrite]
 # --- 番茄小说 ---
-^https?:\/\/gurd\.snssdk\.com\/src\/server\/v3\/package - reject
 ^https?:\/\/.+\.byteimg.com/tos-cn-i-1yzifmftcy\/(.+)-jpeg\.jpeg - reject
 ^https?:\/\/.+\.snssdk\.com\/video\/play\/1\/toutiao\/.+\/mp4 - reject
 ^https?:\/\/.+\.snssdk.com\/api\/ad\/.+ - reject
@@ -8439,7 +8445,6 @@ https://homefront.qunar.com/front/splash/ad - reject-200
 ^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/sys\/app\/adposNew - reject
 ^https?:\/\/external\.fcbox\.com\/wxgw\/post\/suggestion\/query - reject
 ^https?:\/\/support\.you\.163\.com\/appversync\/check - reject
-^https?:\/\/gurd\.snssdk\.com\/src\/server\/v\d\/package - reject
 ^https?:\/\/apimobile\.meituan\.com\/group\/v\d\/recommend\/unity\/recommends - reject
 ^https?:\/\/music\.y\.qq\.com\/maproxy\/getPbCompressAd - reject
 ^https?:\/\/(?>gae2-spclient|guc3-spclient|spclient\.wg)\.spotify\.com(:443)?\/artistview\/v1\/artist\/(.*)&platform=iphone https://$1.spotify.com/artistview/v1/artist/$2&platform=ipad 302
@@ -8788,7 +8793,6 @@ http-response-jq (?i)^https:\/\/app\.zhuanzhuan\.com\/zz\/transfer\/getmymoretoo
 ^http[s]?:\/\/magev6\.if\.qidian\.com\/argus\/api\/v1\/bookshelf\/refresh data-type=text data="{}" header="Content-Type:application/json"
 ^https?:\/\/magev6\.if\.qidian\.com\/argus\/api\/v1\/bookshelf\/getTopOperation data-type=text data="{}" header="Content-Type:application/json"
 ^https?:\/\/magev6\.if\.qidian\.com\/argus\/api\/v2\/adv\/getadvlistbatch data-type=text data="{}" header="Content-Type:application/json"
-^https:\/\/beta-luna\.douyin\.com\/luna\/commerce\/v2\/commerce_info\? data-type=text data="{}" header="Content-Type:application/json"
 ^https?:\/\/y\.gtimg\.cn\/music\/common\/\/upload\/kg_ad/.*?\d{4}\.jpg data-type=tiny-gif
 ^https?:\/\/y\.gtimg\.cn\/music\/common\/upload\/targeted_ads data-type=tiny-gif
 ^https?:\/\/y\.gtimg\.cn\/music\/common\/\/upload\/kg_ad\/.+?\d{3,4}x\d{4} data-type=text data=" "
@@ -9262,7 +9266,6 @@ https://mgesq.api.mgtv.com/v2/user/center/icon data-type=text data="{}" header="
 (?i)^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads\/ data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.near\.by\.corner\.info\/ data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.playboy\.recommend\/ data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/api5-normal-lq\.amemv\.com\/api\/ad\/ data-type=text data="" status-code=404
 (?i)^https:\/\/games\.mobileapi\.hupu\.com\/\d\/\d\.\d\.\d+\/bplapi\/reddot\/v1\/app\/getReddot data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/bbs\.mobileapi\.hupu\.com\/\d\/\d\.\d\.\d+\/(bbsallapi\/tag\/v1\/heatTag|bbsrankapi\/v1\/rating\/list) data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/games\.mobileapi\.hupu\.com\/\d\/\d\.\d\.\d+\/search\/v2\/(hintkeylist|hotkeylist) data-type=text data="{}" header="Content-Type:application/json"
@@ -9411,14 +9414,7 @@ https://mgesq.api.mgtv.com/v2/user/center/icon data-type=text data="{}" header="
 (?i)^https:\/\/h5\.smzdm\.com\/user\/coupon\/coupon_list\? data-type=text data="" status-code=404
 (?i)^https:\/\/s-api\.smzdm\.com\/sou\/search_default_keyword\? data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/s-api\.smzdm\.com\/sou\/popup_coupon\? data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/commerce\/upsells_config\? data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/(api|api5-lq)\.qishui\.com\/luna\/ads\/ data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/ads\/ data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/treasure\/entrance\/config\? data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/media_ads\? data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/commerce\/upsells\? data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/commerce\/v2\/commerce_info\? data-type=text data="{}" header="Content-Type:application/json"
-(?i)^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/listen-video\/reminder\? data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.crm\.screen\.allresource\/ data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.crm\.screen\.predict\/ data-type=text data="{}" header="Content-Type:application/json"
 (?i)^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.tripzoo\.new\.couponlist\/ data-type=text data="{}" header="Content-Type:application/json"
@@ -9780,7 +9776,6 @@ cainiao_json = type=http-response,pattern=^https?:\/\/[^/]+\/gw\/mtop\.cainiao\.
 bdmap_json = type=http-response,pattern=^https?:\/\/newclient\.map\.baidu\.com\/(usersystem\/mine\/page|noticebar\/get|imap\/dl\/s\/UpdateInfo),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/EamonKK/RuCu6/main/Scripts/bdmap.js
 baidu_no_redirect = type=http-response,pattern=^https?:\/\/boxer\.baidu\.com\/scheme\?scheme,requires-body=0,max-size=0,script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/baidu-no-redirect.js
 adsense = type=http-response,pattern=^https?:\/\/(open\.e\.kuaishou\.com\/rest\/e\/v3\/open\/univ$|mi\.gdt\.qq\.com\/gdt_mview\.fcg\?),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/adsense.js
-adunion = type=http-response,pattern=^https?:\/\/is\.snssdk\.com\/api\/ad\/union\/sdk,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/adsense.js
 
 [MITM]
-hostname = %APPEND% -i.vip.iqiyi.com,gurd.snssdk.com,*.api.moji.com,api.weibo.cn,api.weibo.com,weibointl.api.weibo.cn,weibointl.api.weibo.com,cn-acs.m.cainiao.com,home-bff-mtop.cainiao.com,netflow-mtop.cainiao.com,netflow-reply-mtop.cainiao.com,community-mtop.cainiao.com,guoguo-cdn.cainiao.com,mapi.dianping.com,m.dianping.com,catfront.dianping.com,catdot.dianping.com,iface.iqiyi.com,act.vip.iqiyi.com,intl.iqiyi.com,cards.iqiyi.com,comment-card.iqiyi.com,access.if.iqiyi.com,search.video.iqiyi.com,damang.api.mgtv.com,dc.bz.mgtv.com,dc2.bz.mgtv.com,hb-boom.api.mgtv.com,me.bz.mgtv.com,mgesq.api.mgtv.com,mob-st.bz.mgtv.com,mobile-thor.api.mgtv.com,mobile.api.mgtv.com,mobileso.bz.mgtv.com,p.c.music.126.net,*.umetrip.com,*.uve.weibo.com,edith.xiaohongshu.com,www.xiaohongshu.com,so.xiaohongshu.com,rec.xiaohongshu.com,ci.xiaohongshu.com,3gimg.qq.com,4gimg.map.qq.com,acs-m.freshippo.com,acs.m.goofish.com,acs.m.taobao.com,acs.youku.com,ad.12306.cn,ad.cj.sina.cn,ai.amap.com,amdc.m.taobao.com,ap*.smzdm.com,api-overmind.youdao.com,api-shoulei-ssl.xunlei.com,api.alipan.com,api.caiyunapp.com,api.coolapk.com,api.douban.com,api.gameplus.qq.com,api.gotokeep.com,api.kmovie.gifshow.com,api.m.jd.com,api.pinduoduo.com,api.qishui.com,api.smart.jd.com,api.yangkeduo.com,api.zhihu.com,api2.helper.qq.com,app.bilibili.com,app.dewu.com,app.mval.qq.com,app.zhuanzhuan.com,appcloud2.zhihu.com,appconf.mail.163.com,appwk.baidu.com,article-api.smzdm.com,as.xiaojukeji.com,audiobookpay.kuwo.cn,az2-api-js.gifshow.com,az2-api.ksapisrv.com,az2-live.ksapisrv.com,az4-api-idc.ksapisrv.com,az4-api.ksapisrv.com,b2baifanfan.baidu.com,baike-api.smzdm.com,bd-api.kuwo.cn,beta-luna.douyin.com,bgw.xinyue.qq.com,bk.bingo.qq.com,bodianimgcdn.kuwo.cn,c.m.163.com,capi.lkcoffee.com,cdb.meituan.com,cdke.youdao.com,cdn.kuaidi100.com,cdn.poizon.com,center.amap.com,ci.rnote.com,client.mail.163.com,client.qunar.com,comapi.reader.qq.com,common.diditaxi.com.cn,commontgw.reader.qq.com,conf.diditaxi.com.cn,consumer.fcbox.com,cover.baidu.com,ct.xiaojukeji.com,daijia.kuaidadi.com,dict.youdao.com,dictvip-business.youdao.com,djcapp.game.qq.com,dss0.bdstatic.com,ecapi.lkcoffee.com,edith.rnote.com,external.fcbox.com,fc-video.cdn.bcebos.com,fcvbjbcebos.baidu.com,freight.xiaojukeji.com,g-acs.m.goofish.com,g.alicdn.com,games.mobileapi.hupu.com,gql-fed.reddit.com,gql.reddit.com,gss0.bdstatic.com,guide-acs.m.taobao.com,gw.api.ddxq.mobi,h5api.sginput.qq.com,h5app.kuwo.cn,haojia-api.smzdm.com,haojia.m.smzdm.com,homefront.qunar.com,homepage-api.smzdm.com,images.client.vip.xunlei.com,imgcache.qq.com,interface*.music.163.com,ios.wps.cn,iphone.ac.qq.com,jdread-api.jd.com,link.zhihu.com,lives.l.qq.com,lop-proxy.jd.com,m*.amap.com,m-cloud.zhihu.com,m.ctrip.com,m.lkcoffee.com,m.ximalaya.com,m.you.163.com,mage*.if.qidian.com,maicai.api.ddxq.mobi,mall.meituan.com,manga.bilibili.com,mapi.weibo.com,mbd.baidu.com,mcs-mimp-web.sf-express.com,member.alipan.com,mgxhtj.kuwo.cn,mime.baidu.com,mlol.qt.qq.com,mmgr.gtimg.com,mobile.ximalaya.com,mobile.yangkeduo.com,mobilehera.ximalaya.com,mobwsa.ximalaya.com,mp.weixin.qq.com,ms.jr.jd.com,musicpay.kuwo.cn,mwsa.ximalaya.com,ndstatic.cdn.bcebos.com,new.vip.weibo.cn,newclient.map.baidu.com,nmobi.kuwo.cn,omgup*.xiaojukeji.com,open-cms-api.quark.cn,oral.youdao.com,ossweb-img.qq.com,p.du.163.com,p.kuaidi100.com,p.meituan.com,page-info.zhihu.com,pan.baidu.com,portal-portm.meituan.com,qde.qunar.com,qidian.qpic.cn,qt.qq.com,r.inews.qq.com,r6.mo.baidu.com,rec.rnote.com,render-oss-cdn.amap.com,res.mi.baidu.com,res.xiaojukeji.com,rms.meituan.com,rtm.fcbox.com,s-api.smzdm.com,search.ximalaya.com,searchrecterm.kuwo.cn,searchwsa.ximalaya.com,security.wechat.com,shopic.sf-express.com,sns.amap.com,so.rnote.com,sports3.gtimg.com,ss0.bdstatic.com,ssl.kohsocialapp.qq.com,starplucker.cyapi.cn,static.gameplus.qq.com,staticsns.cdn.bcebos.com,statistic.live.126.net,support.you.163.com,tb1.bdstatic.com,tb2.bdstatic.com,tqt.weibo.cn,ucmp.sf-express.com,un-acs.youku.com,update.pan.baidu.com,user-api.smzdm.com,user.api.ddxq.mobi,vv.video.qq.com,waimai-guide.ele.me,web-render.zhihu.com,webcdn.m.qq.com,wmapi.meituan.com,wrapper.cyapi.cn,www.123pan.com,www.meituan.com,www.rnote.com,www.zhihu.com,y.gtimg.cn,zhiyou.m.smzdm.com,zhuanlan.zhihu.com,ucdc2-upaas.uc.cn,api.xiangji.qq.com,grpc.biliapi.net,api.bilibili.com,api.live.bilibili.com,www.coolapk.com,music.y.qq.com,*-spclient.spotify.com,spclient.wg.spotify.com,app-conf.ds.163.com,youtubei.googleapis.com,wx.maoyan.com,vod-movie.maoyan.com,api.maoyan.com,peppermall.meituan.com,api.hellobike.com,htwkop.xiaojukeji.com,webchatapp.fcbox.com,web.meituan.com,shopping.ele.me,mdn.alicdn.com,alsc-buy2.ele.me,mobile.12306.cn,zhstatic.zhihu.com,post.m.smzdm.com,aiqicha.baidu.com,weibo.com,card.weibo.com,oss.amap.com,storage.jd.com,apimobile.meituan.com,sqt.meituan.com,h5.m.goofish.com,tiance.wps.cn,ovs-shopwindow-server*.wps.com,ut.xiaojukeji.com,api.udache.com,api.map.baidu.com,yixiu-abtest.alicdn.com,is.snssdk.com,mediacloud.xiaohongshu.com,dorangesource.alicdn.com,apd-vlive.apdcdn.tc.qq.com,wapi.kuwo.cn,appi.kuwo.cn,vip*.kuwo.cn,upos-sz-static.bilivideo.com,conf-m-ssl.xunlei.com,umerp.umetrip.com.cn,bkclient.umetrip.com.cn,gw.m.163.com,dualstack*.amap.com,slugger.qunar.com,sec.sginput.qq.com,gateway.kugou.com,gatewayretry.kugou.com,gzacshow.kugou.com,m1fxgroup.kugou.com,hwstore.kugou.com,ep.kugou.com,amdc.m.ele.me,msgacs.m.taobao.com,h5api.m.taobao.com,acs.m.tmall.com,boxer.baidu.com,yongche.baidu.com,emby.bbqwq.com,biz.cyapi.cn,guide-acs.m.tmall.com,acs.m.freshippo.com,acs-m.taobao.com,outfliggys.m.taobao.com,oia.zhihu.com,bodiancdn.kuwo.cn,ab-bodian.kuwo.cn,api-m2u.kuaishou.com,api.cc.163.com,api.ring.kugou.com,api5-lq.qishui.com,api5-normal-lq.amemv.com,app.cj.sina.com.cn,appapi.cc.163.com,bbs.mobileapi.hupu.com,cc.163.com,color.jddj.com,comment.mgtv.com,dashi.163.com,ecom.map.baidu.com,energy.xiaojukeji.com,f-api.kdocs.cn,fairy.mobileapi.hupu.com,fanyi-app.baidu.com,fanyiguan-server.youdao.com,forecast.sina.cn,frodo.douban.com,h5.smzdm.com,haojia-cdn.smzdm.com,htwkop-st.xiaojukeji.com,idgdata.baidu.com,info.amap.com,jiafeigou-1251885898.cos.ap-guangzhou.myqcloud.com,longquan-mtop.cainiao.com,m.douban.com,maphotel.baidu.com,mshare.cc.163.com,nbcps-mtop.cainiao.com,news.cj.sina.cn,poi.map.xiaojukeji.com,quotes.sina.com.cn,read.douban.com,recommend.cj.sina.cn,scan-order.quark.cn,search.cj.sina.cn,tanbi.baidu.com,tianshu.qq.com,tingshu.kuwo.cn,wnsaviator.kg.qq.com,www.kdocs.cn,ywab.reader.qq.com,zhida.zhihu.com
+hostname = %APPEND% -i.vip.iqiyi.com,*.api.moji.com,api.weibo.cn,api.weibo.com,weibointl.api.weibo.cn,weibointl.api.weibo.com,cn-acs.m.cainiao.com,home-bff-mtop.cainiao.com,netflow-mtop.cainiao.com,netflow-reply-mtop.cainiao.com,community-mtop.cainiao.com,guoguo-cdn.cainiao.com,mapi.dianping.com,m.dianping.com,catfront.dianping.com,catdot.dianping.com,iface.iqiyi.com,act.vip.iqiyi.com,intl.iqiyi.com,cards.iqiyi.com,comment-card.iqiyi.com,access.if.iqiyi.com,search.video.iqiyi.com,damang.api.mgtv.com,dc.bz.mgtv.com,dc2.bz.mgtv.com,hb-boom.api.mgtv.com,me.bz.mgtv.com,mgesq.api.mgtv.com,mob-st.bz.mgtv.com,mobile-thor.api.mgtv.com,mobile.api.mgtv.com,mobileso.bz.mgtv.com,p.c.music.126.net,*.umetrip.com,*.uve.weibo.com,edith.xiaohongshu.com,www.xiaohongshu.com,so.xiaohongshu.com,rec.xiaohongshu.com,ci.xiaohongshu.com,3gimg.qq.com,4gimg.map.qq.com,acs-m.freshippo.com,acs.m.goofish.com,acs.m.taobao.com,acs.youku.com,ad.12306.cn,ad.cj.sina.cn,ai.amap.com,amdc.m.taobao.com,ap*.smzdm.com,api-overmind.youdao.com,api-shoulei-ssl.xunlei.com,api.alipan.com,api.caiyunapp.com,api.coolapk.com,api.douban.com,api.gameplus.qq.com,api.gotokeep.com,api.kmovie.gifshow.com,api.m.jd.com,api.pinduoduo.com,api.qishui.com,api.smart.jd.com,api.yangkeduo.com,api.zhihu.com,api2.helper.qq.com,app.bilibili.com,app.dewu.com,app.mval.qq.com,app.zhuanzhuan.com,appcloud2.zhihu.com,appconf.mail.163.com,appwk.baidu.com,article-api.smzdm.com,as.xiaojukeji.com,audiobookpay.kuwo.cn,az2-api-js.gifshow.com,az2-api.ksapisrv.com,az2-live.ksapisrv.com,az4-api-idc.ksapisrv.com,az4-api.ksapisrv.com,b2baifanfan.baidu.com,baike-api.smzdm.com,bd-api.kuwo.cn,bgw.xinyue.qq.com,bk.bingo.qq.com,bodianimgcdn.kuwo.cn,c.m.163.com,capi.lkcoffee.com,cdb.meituan.com,cdke.youdao.com,cdn.kuaidi100.com,cdn.poizon.com,center.amap.com,ci.rnote.com,client.mail.163.com,client.qunar.com,comapi.reader.qq.com,common.diditaxi.com.cn,commontgw.reader.qq.com,conf.diditaxi.com.cn,consumer.fcbox.com,cover.baidu.com,ct.xiaojukeji.com,daijia.kuaidadi.com,dict.youdao.com,dictvip-business.youdao.com,djcapp.game.qq.com,dss0.bdstatic.com,ecapi.lkcoffee.com,edith.rnote.com,external.fcbox.com,fc-video.cdn.bcebos.com,fcvbjbcebos.baidu.com,freight.xiaojukeji.com,g-acs.m.goofish.com,g.alicdn.com,games.mobileapi.hupu.com,gql-fed.reddit.com,gql.reddit.com,gss0.bdstatic.com,guide-acs.m.taobao.com,gw.api.ddxq.mobi,h5api.sginput.qq.com,h5app.kuwo.cn,haojia-api.smzdm.com,haojia.m.smzdm.com,homefront.qunar.com,homepage-api.smzdm.com,images.client.vip.xunlei.com,imgcache.qq.com,interface*.music.163.com,ios.wps.cn,iphone.ac.qq.com,jdread-api.jd.com,link.zhihu.com,lives.l.qq.com,lop-proxy.jd.com,m*.amap.com,m-cloud.zhihu.com,m.ctrip.com,m.lkcoffee.com,m.ximalaya.com,m.you.163.com,mage*.if.qidian.com,maicai.api.ddxq.mobi,mall.meituan.com,manga.bilibili.com,mapi.weibo.com,mbd.baidu.com,mcs-mimp-web.sf-express.com,member.alipan.com,mgxhtj.kuwo.cn,mime.baidu.com,mlol.qt.qq.com,mmgr.gtimg.com,mobile.ximalaya.com,mobile.yangkeduo.com,mobilehera.ximalaya.com,mobwsa.ximalaya.com,mp.weixin.qq.com,ms.jr.jd.com,musicpay.kuwo.cn,mwsa.ximalaya.com,ndstatic.cdn.bcebos.com,new.vip.weibo.cn,newclient.map.baidu.com,nmobi.kuwo.cn,omgup*.xiaojukeji.com,open-cms-api.quark.cn,oral.youdao.com,ossweb-img.qq.com,p.du.163.com,p.kuaidi100.com,p.meituan.com,page-info.zhihu.com,pan.baidu.com,portal-portm.meituan.com,qde.qunar.com,qidian.qpic.cn,qt.qq.com,r.inews.qq.com,r6.mo.baidu.com,rec.rnote.com,render-oss-cdn.amap.com,res.mi.baidu.com,res.xiaojukeji.com,rms.meituan.com,rtm.fcbox.com,s-api.smzdm.com,search.ximalaya.com,searchrecterm.kuwo.cn,searchwsa.ximalaya.com,security.wechat.com,shopic.sf-express.com,sns.amap.com,so.rnote.com,sports3.gtimg.com,ss0.bdstatic.com,ssl.kohsocialapp.qq.com,starplucker.cyapi.cn,static.gameplus.qq.com,staticsns.cdn.bcebos.com,statistic.live.126.net,support.you.163.com,tb1.bdstatic.com,tb2.bdstatic.com,tqt.weibo.cn,ucmp.sf-express.com,un-acs.youku.com,update.pan.baidu.com,user-api.smzdm.com,user.api.ddxq.mobi,vv.video.qq.com,waimai-guide.ele.me,web-render.zhihu.com,webcdn.m.qq.com,wmapi.meituan.com,wrapper.cyapi.cn,www.123pan.com,www.meituan.com,www.rnote.com,www.zhihu.com,y.gtimg.cn,zhiyou.m.smzdm.com,zhuanlan.zhihu.com,ucdc2-upaas.uc.cn,api.xiangji.qq.com,grpc.biliapi.net,api.bilibili.com,api.live.bilibili.com,www.coolapk.com,music.y.qq.com,*-spclient.spotify.com,spclient.wg.spotify.com,app-conf.ds.163.com,youtubei.googleapis.com,wx.maoyan.com,vod-movie.maoyan.com,api.maoyan.com,peppermall.meituan.com,api.hellobike.com,htwkop.xiaojukeji.com,webchatapp.fcbox.com,web.meituan.com,shopping.ele.me,mdn.alicdn.com,alsc-buy2.ele.me,mobile.12306.cn,zhstatic.zhihu.com,post.m.smzdm.com,aiqicha.baidu.com,weibo.com,card.weibo.com,oss.amap.com,storage.jd.com,apimobile.meituan.com,sqt.meituan.com,h5.m.goofish.com,tiance.wps.cn,ovs-shopwindow-server*.wps.com,ut.xiaojukeji.com,api.udache.com,api.map.baidu.com,yixiu-abtest.alicdn.com,mediacloud.xiaohongshu.com,dorangesource.alicdn.com,apd-vlive.apdcdn.tc.qq.com,wapi.kuwo.cn,appi.kuwo.cn,vip*.kuwo.cn,upos-sz-static.bilivideo.com,conf-m-ssl.xunlei.com,umerp.umetrip.com.cn,bkclient.umetrip.com.cn,gw.m.163.com,dualstack*.amap.com,slugger.qunar.com,sec.sginput.qq.com,gateway.kugou.com,gatewayretry.kugou.com,gzacshow.kugou.com,m1fxgroup.kugou.com,hwstore.kugou.com,ep.kugou.com,amdc.m.ele.me,msgacs.m.taobao.com,h5api.m.taobao.com,acs.m.tmall.com,boxer.baidu.com,yongche.baidu.com,emby.bbqwq.com,biz.cyapi.cn,guide-acs.m.tmall.com,acs.m.freshippo.com,acs-m.taobao.com,outfliggys.m.taobao.com,oia.zhihu.com,bodiancdn.kuwo.cn,ab-bodian.kuwo.cn,api-m2u.kuaishou.com,api.cc.163.com,api.ring.kugou.com,api5-lq.qishui.com,app.cj.sina.com.cn,appapi.cc.163.com,bbs.mobileapi.hupu.com,cc.163.com,color.jddj.com,comment.mgtv.com,dashi.163.com,ecom.map.baidu.com,energy.xiaojukeji.com,f-api.kdocs.cn,fairy.mobileapi.hupu.com,fanyi-app.baidu.com,fanyiguan-server.youdao.com,forecast.sina.cn,frodo.douban.com,h5.smzdm.com,haojia-cdn.smzdm.com,htwkop-st.xiaojukeji.com,idgdata.baidu.com,info.amap.com,jiafeigou-1251885898.cos.ap-guangzhou.myqcloud.com,longquan-mtop.cainiao.com,m.douban.com,maphotel.baidu.com,mshare.cc.163.com,nbcps-mtop.cainiao.com,news.cj.sina.cn,poi.map.xiaojukeji.com,quotes.sina.com.cn,read.douban.com,recommend.cj.sina.cn,scan-order.quark.cn,search.cj.sina.cn,tanbi.baidu.com,tianshu.qq.com,tingshu.kuwo.cn,wnsaviator.kg.qq.com,www.kdocs.cn,ywab.reader.qq.com,zhida.zhihu.com
